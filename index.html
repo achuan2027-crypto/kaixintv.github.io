@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151722">
+  <title>开心短剧 app 官方永久发布页</title>
+  <meta name="description" content="开心短剧汇集都市、甜宠、逆袭、古装、悬疑等热门短剧，提供开心短剧APP下载、开心短剧iOS版及安卓APK安装指南，整合黄果APP、黄豆APP、短剧TV等热门平台入口，轻松发现精彩好剧，随时随地畅享追剧乐趣。">
+  <meta name="keywords" content="开心短剧,开心短剧app,开心短剧ios,开心短剧apk,短剧,黄果app,黄豆app,短剧tv">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%2260%22%20height%3D%2260%22%20rx%3D%2217%22%20fill%3D%22%23f9a919%22%2F%3E%3Cpath%20fill%3D%22%23251e1a%22%20d%3D%22M24%2016L49%2032L24%2048Z%22%2F%3E%3C%2Fsvg%3E">
+  <style>
+:root {
+  --bg-color: #0b0c10;
+  --bg-gradient: radial-gradient(circle at top, #1f1b2d 0%, #0b0c10 70%);
+  --card-bg: #151722;
+  --card-hover: #1c1f2e;
+  --card-border: #262a3d;
+  --primary: #f59e0b; 
+  --primary-hover: #d97706;
+  --primary-glow: rgba(245, 158, 11, 0.2);
+  --accent-red: #ef4444;
+  --accent-green: #10b981;
+  --text-main: #f3f4f6;
+  --text-muted: #9ca3af;
+  --text-sub: #6b7280;
+  --radius-lg: 14px;
+  --radius-md: 10px;
+  --radius-sm: 6px;
+  --shadow-card: 0 4px 20px -2px rgba(0, 0, 0, 0.45), 0 0 0 1px var(--card-border);
+  --transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg-color);
+  background-image: var(--bg-gradient);
+  background-attachment: fixed;
+  color: var(--text-main);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  line-height: 1.5;
+  min-height: 100vh;
+  padding: 20px 12px 60px;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  max-width: 540px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Header & Brand */
+.header-brand {
+  text-align: center;
+  padding: 16px 0 8px;
+}
+
+.logo-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 220px;
+  margin-bottom: 8px;
+  transition: transform 0.3s ease;
+}
+
+.logo-wrap:hover {
+  transform: scale(1.03);
+}
+
+.logo-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.brand-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(245, 158, 11, 0.12);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  color: var(--primary);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  margin-top: 4px;
+}
+
+.pulse-dot {
+  width: 7px;
+  height: 7px;
+  background-color: var(--accent-green);
+  border-radius: 50%;
+  display: inline-block;
+  box-shadow: 0 0 8px var(--accent-green);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(0.85); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+.brand-subtitle {
+  color: var(--text-muted);
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+/* Cards Base */
+.field {
+  background: var(--card-bg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  padding: 18px 18px;
+  transition: var(--transition);
+}
+
+.field:hover {
+  border-color: rgba(245, 158, 11, 0.3);
+}
+
+/* Card Header */
+.card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  padding-bottom: 10px;
+}
+
+.card-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.card-title .icon {
+  font-size: 17px;
+}
+
+.card-tag {
+  font-size: 12px;
+  color: var(--text-sub);
+  background: rgba(255, 255, 255, 0.04);
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+}
+
+/* Tip / Bookmark Card */
+.field-tip {
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.12) 0%, rgba(245, 158, 11, 0.1) 100%);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  text-align: center;
+  padding: 14px 16px;
+}
+
+.tip-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #fca5a5;
+  margin-bottom: 4px;
+}
+
+.tip-title b {
+  color: #ef4444;
+  background: rgba(239, 68, 68, 0.15);
+  padding: 1px 6px;
+  border-radius: 4px;
+  margin: 0 2px;
+}
+
+.tip-desc {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.tip-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* Action Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: var(--radius-md);
+  border: none;
+  cursor: pointer;
+  transition: var(--transition);
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-hover) 100%);
+  color: #111827;
+  box-shadow: 0 2px 8px var(--primary-glow);
+}
+
+.btn-primary:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--card-border);
+  color: var(--text-main);
+}
+
+.btn-outline:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.btn-sm {
+  padding: 4px 10px;
+  font-size: 12px;
+}
+
+/* Links List */
+.link-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.link-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  transition: var(--transition);
+}
+
+.link-item:hover {
+  background: var(--card-hover);
+  border-color: rgba(245, 158, 11, 0.35);
+}
+
+.link-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  overflow: hidden;
+}
+
+.link-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-main);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.link-url {
+  font-size: 13px;
+  color: var(--text-muted);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.link-tag {
+  font-size: 10px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.tag-fast {
+  background: rgba(16, 185, 129, 0.15);
+  color: #34d399;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.tag-perm {
+  background: rgba(245, 158, 11, 0.15);
+  color: #fbbf24;
+  border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+.tag-backup {
+  background: rgba(99, 102, 241, 0.15);
+  color: #818cf8;
+  border: 1px solid rgba(99, 102, 241, 0.3);
+}
+
+.link-speed {
+  font-size: 11px;
+  color: #10b981;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.link-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  margin-left: 10px;
+}
+
+/* Email Box */
+.mail-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(234, 67, 53, 0.08);
+  border: 1px solid rgba(234, 67, 53, 0.25);
+  border-radius: var(--radius-md);
+  padding: 10px 14px;
+  margin-bottom: 12px;
+}
+
+.mail-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mail-icon {
+  width: 32px;
+  height: 32px;
+  background: #ea4335;
+  color: #fff;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.mail-text .mail-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.mail-text .mail-addr {
+  font-size: 12px;
+  color: #fca5a5;
+  font-family: ui-monospace, SFMono-Regular, monospace;
+}
+
+.mail-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Channel Grid */
+.channel-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+}
+
+.channel-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  color: var(--text-main);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.channel-item:hover {
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(245, 158, 11, 0.4);
+}
+
+.channel-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.channel-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.channel-icon.tg { background: #0088cc; color: #fff; }
+.channel-icon.x { background: #000; color: #fff; border: 1px solid #333; }
+.channel-icon.tk { background: linear-gradient(135deg, #25f4ee 0%, #fe2c55 100%); color: #000; font-weight: 800; }
+.channel-icon.yt { background: #ff0000; color: #fff; }
+
+.channel-text .title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.channel-text .handle {
+  font-size: 11px;
+  color: var(--text-sub);
+}
+
+/* Notice & Warning Box */
+.notice-box {
+  background: rgba(239, 68, 68, 0.06);
+  border-left: 3px solid #ef4444;
+  padding: 12px 14px;
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  margin-bottom: 10px;
+}
+
+.notice-box h5 {
+  color: #f87171;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.notice-list {
+  list-style: none;
+  font-size: 12px;
+  color: var(--text-muted);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.notice-list li {
+  position: relative;
+  padding-left: 14px;
+  line-height: 1.5;
+}
+
+.notice-list li::before {
+  content: "•";
+  position: absolute;
+  left: 2px;
+  color: #ef4444;
+}
+
+.notice-list.tips li::before {
+  color: var(--primary);
+}
+
+/* Toast */
+#toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%) translateY(40px);
+  background: rgba(20, 24, 38, 0.95);
+  backdrop-filter: blur(10px);
+  color: #fff;
+  border: 1px solid var(--primary);
+  padding: 10px 22px;
+  border-radius: 9999px;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  font-size: 12px;
+  color: var(--text-sub);
+  padding: 16px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+@media (max-width: 480px) {
+  .channel-grid {
+    grid-template-columns: 1fr;
+  }
+  .field {
+    padding: 15px 14px;
+  }
+}
+
+/* 窄屏布局、键盘焦点与文字标志 */
+html { color-scheme:dark }
+button { font-family:inherit; line-height:1.5 }
+.brand-title { display:inline-flex; align-items:center; justify-content:center; max-width:100%; min-height:78px; gap:11px; font-size:clamp(26px,7vw,36px); line-height:1.25; letter-spacing:.015em; font-weight:850; color:#f9fafb; overflow-wrap:anywhere; margin:0 auto 7px }
+.play-icon { display:inline-grid; place-items:center; width:1.48em; height:1.48em; flex:none; border-radius:32%; background:linear-gradient(145deg,#ffe584,#f59e0b 60%,#e17812); box-shadow:0 5px 21px #fb9b1026,inset 1px 1px 2px #fffc }
+.play-icon::before { content:''; margin-left:8%; width:0; height:0; border-top:.33em solid transparent; border-bottom:.33em solid transparent; border-left:.5em solid #231b15 }
+.brand-subtitle a { color:var(--primary); font-weight:600; text-decoration:none }
+.logo-wrap { margin:0 auto 8px; max-width:min(70vw,240px) }
+.logo-img { max-height:110px; object-fit:contain }
+.logo-wrap .brand-title { display:none }
+:focus-visible { outline:2px solid #fef3c7; outline-offset:3px }
+.link-name { flex-wrap:wrap; gap:4px 6px }
+.link-name,.brand-subtitle,.channel-text,.mail-addr,.footer,.notice-list,.brand-badge { overflow-wrap:anywhere }
+.link-tag,.channel-icon,.mail-icon,.btn,.card-tag { flex-shrink:0 }
+.card-header,.tip-actions,.mail-box,.channel-item { gap:8px }
+.link-item,.link-info,.mail-info,.mail-text,.channel-item,.channel-meta,.channel-text,.card-title { min-width:0 }
+.link-info { flex:1 }
+.link-url { display:block; max-width:100% }
+.mail-actions { flex-shrink:0 }
+.mail-box:last-child,.notice-box { margin-bottom:0 }
+.tip-actions { flex-wrap:wrap }
+.card-tag,.channel-text .handle,.footer { color:#a0a8bd }
+.channel-grid { grid-template-columns:repeat(2,minmax(0,1fr)) }
+.channel-icon.other { color:#ffca70; background:#f59e0b20; font-size:16px }
+#toast { width:max-content; max-width:90%; text-align:center; border-radius:14px }
+.btn-sm { min-height:31px }
+@media(max-width:480px) {
+ .channel-grid { grid-template-columns:1fr }
+ .card-title { font-size:15px }
+ .card-tag { font-size:11px }
+ .link-item { padding:10px }
+ .btn-sm { min-height:34px }
+ .brand-title { min-height:65px }
+}
+@media(max-width:380px) {
+ .link-item,.mail-box { align-items:stretch; flex-direction:column; gap:8px }
+ .link-actions,.mail-actions { margin:0 }
+ .link-actions > *, .mail-actions > * { flex:1 }
+ .card-header { flex-wrap:wrap }
+ .field { padding:13px 12px }
+ .tip-actions .btn { padding:5px 8px }
+}
+@media(prefers-reduced-motion:reduce) { *,*::after,*::before { animation:none!important; transition:none!important } }
+
+  </style>
+</head>
+<body>
+<main class="container">
+  <header class="header-brand">
+    <h1><span class="brand-title"><span class="play-icon" aria-hidden="true"></span>开心短剧app永久发布页官方</span></h1>
+    <div><div class="brand-badge"><span class="pulse-dot"></span>最新地址发布页</div></div>
+    <div class="brand-subtitle">主站域名 <a href="https://www.kxdj004.com/" target="_blank" rel="noopener noreferrer">www.kxdj004.com</a> · 请核对后访问</div>
+  </header>
+  <section class="field field-tip">
+    <div class="tip-title" id="key-hint">按 <b id="shortcut">Ctrl + D</b> 收藏本页 · 随时找到入口</div>
+    <p class="tip-desc">手机用户可通过浏览器菜单将本页添加到主屏幕</p>
+    <div class="tip-actions">
+      <button type="button" data-action="save" class="btn btn-outline btn-sm">★ 收藏本页</button>
+      <button type="button" data-action="page" class="btn btn-primary btn-sm">📋 复制发布页网址</button>
+    </div>
+  </section>
+  <section class="field">
+    <div class="card-header"><h2 class="card-title"><span aria-hidden="true" class="icon">🚀</span>快捷访问线路</h2><span class="card-tag">任选一条</span></div>
+    <div class="link-list" id="quick-links">
+      <div class="link-item">
+        <div class="link-info">
+          <div class="link-name">开心短剧 5 通道</div>
+          <div class="link-url" title="https://www.kxdj005.com/">https://www.kxdj005.com</div>
+        </div>
+        <div class="link-actions">
+          <button type="button" data-action="copy" data-value="https://www.kxdj005.com/" class="btn btn-outline btn-sm" aria-label="复制开心短剧 5 通道的网址">复制</button>
+          <a class="btn btn-primary btn-sm" href="https://www.kxdj005.com/" target="_blank" rel="noopener noreferrer" aria-label="进入开心短剧 5 通道">进入</a>
+        </div>
+      </div>
+      <div class="link-item">
+        <div class="link-info">
+          <div class="link-name">开心短剧 6 通道</div>
+          <div class="link-url" title="https://www.kxdj006.com/">https://www.kxdj006.com</div>
+        </div>
+        <div class="link-actions">
+          <button type="button" data-action="copy" data-value="https://www.kxdj006.com/" class="btn btn-outline btn-sm" aria-label="复制开心短剧 6 通道的网址">复制</button>
+          <a class="btn btn-primary btn-sm" href="https://www.kxdj006.com/" target="_blank" rel="noopener noreferrer" aria-label="进入开心短剧 6 通道">进入</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="field">
+    <div class="card-header"><h2 class="card-title"><span aria-hidden="true" class="icon">🛡️</span>主站与常用入口</h2><span class="card-tag">建议收藏</span></div>
+    <div class="link-list" id="main-links">
+      <div class="link-item">
+        <div class="link-info">
+          <div class="link-name">网站首页 <span class="link-tag tag-perm">主站</span></div>
+          <div class="link-url" title="https://www.kxdj004.com/">https://www.kxdj004.com</div>
+        </div>
+        <div class="link-actions">
+          <button type="button" data-action="copy" data-value="https://www.kxdj004.com/" class="btn btn-outline btn-sm" aria-label="复制网站首页的网址">复制</button>
+          <a class="btn btn-primary btn-sm" href="https://www.kxdj004.com/" target="_blank" rel="noopener noreferrer" aria-label="直达网站首页">直达</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <section class="field">
+    <div class="card-header"><h2 class="card-title"><span aria-hidden="true" class="icon">✉️</span>联系方式与社交平台</h2><span class="card-tag">保持联系</span></div>
+    <div class="mail-box">
+      <div class="mail-info"><div class="mail-icon">@</div><div class="mail-text"><div class="mail-title">联系邮箱</div><div class="mail-addr">Sule68002@gmail.com</div></div></div>
+      <div class="mail-actions"><button type="button" class="btn btn-outline btn-sm" data-action="email" data-value="Sule68002@gmail.com">复制</button><a class="btn btn-primary btn-sm" href="mailto:Sule68002@gmail.com">发信</a></div>
+    </div>
+    <div class="channel-grid"><a class="channel-item" href="https://t.me/kxdjsw" target="_blank" rel="noopener noreferrer"><div class="channel-meta"><div class="channel-icon tg">TG</div><div class="channel-text"><div class="title">TG 官方客服</div><div class="handle">@kxdjsw</div></div></div><span class="btn btn-outline btn-sm">前往</span></a>
+      <a class="channel-item" href="https://t.me/Miss_Taizi" target="_blank" rel="noopener noreferrer"><div class="channel-meta"><div class="channel-icon tg">TG</div><div class="channel-text"><div class="title">流量合作</div><div class="handle">@Miss_Taizi</div></div></div><span class="btn btn-outline btn-sm">前往</span></a>
+      <a class="channel-item" href="https://u5mi0wihuoar.oaqyrfd8f1.ukumym.com/9ca14b2ff9ca55bf" target="_blank" rel="noopener noreferrer"><div class="channel-meta"><div class="channel-icon other">↗</div><div class="channel-text"><div class="title">安卓下载链接apk</div><div class="handle">u5mi0wihuoar.oaqyrfd8f1.ukumym.com</div></div></div><span class="btn btn-outline btn-sm">前往</span></a>
+      <a class="channel-item" href="https://www.kxdj006.com/" target="_blank" rel="noopener noreferrer"><div class="channel-meta"><div class="channel-icon other">↗</div><div class="channel-text"><div class="title">ios苹果链接</div><div class="handle">kxdj006.com</div></div></div><span class="btn btn-outline btn-sm">前往</span></a></div>
+  </section>
+  <section class="field"><div class="notice-box"><h5>⚠️ 开心短剧app永久发布页官方访问提醒</h5>
+      <ul class="notice-list"><li>打开链接前请核对浏览器地址栏中的域名。</li>
+        <li>请勿向陌生人透露密码、短信验证码或付款信息。</li></ul>
+    </div></section>
+  <section class="field"><div class="card-header"><h2 class="card-title"><span aria-hidden="true" class="icon">💡</span>无法访问时怎么办</h2><span class="card-tag">访问指南</span></div>
+    <ul class="notice-list tips"><li>如果当前线路打不开，请尝试其他入口，或稍后再试。</li>
+        <li>手机用户可在浏览器菜单中选择「添加到主屏幕」，方便下次访问。</li></ul>
+  </section>
+  <footer class="footer"><div>© 2026 开心短剧app永久发布页官方 · 地址发布页</div><div>备案号:国际0000000000001</div></footer>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+<!-- 以下数据供离线编辑器重新导入。需要修改时，在编辑器内打开本文件并重新导出。 -->
+<script type="application/json" id="page-data">{
+  "name": "开心短剧app永久发布页官方",
+  "home": "https://www.kxdj004.com",
+  "badge": "最新地址发布页",
+  "logo": "",
+  "icon": "",
+  "email": "Sule68002@gmail.com",
+  "quick": [
+    {
+      "name": "开心短剧 5 通道",
+      "url": "https://www.kxdj005.com",
+      "tag": ""
+    },
+    {
+      "name": "开心短剧 6 通道",
+      "url": "https://www.kxdj006.com",
+      "tag": ""
+    }
+  ],
+  "main": [],
+  "mirror": [],
+  "channel": [
+    {
+      "name": "TG 官方客服",
+      "url": "https://t.me/kxdjsw",
+      "tag": "@kxdjsw"
+    },
+    {
+      "name": "流量合作",
+      "url": "https://t.me/Miss_Taizi",
+      "tag": "@Miss_Taizi"
+    },
+    {
+      "name": "安卓下载链接apk",
+      "url": "https://u5mi0wihuoar.oaqyrfd8f1.ukumym.com/9ca14b2ff9ca55bf",
+      "tag": ""
+    },
+    {
+      "name": "ios苹果链接",
+      "url": "https://www.kxdj006.com",
+      "tag": ""
+    }
+  ],
+  "title": "开心短剧 app 官方永久发布页",
+  "keywords": "开心短剧,开心短剧app,开心短剧ios,开心短剧apk,短剧,黄果app,黄豆app,短剧tv",
+  "desc": "开心短剧汇集都市、甜宠、逆袭、古装、悬疑等热门短剧，提供开心短剧APP下载、开心短剧iOS版及安卓APK安装指南，整合黄果APP、黄豆APP、短剧TV等热门平台入口，轻松发现精彩好剧，随时随地畅享追剧乐趣。",
+  "footer": "备案号:国际0000000000001",
+  "warning": "打开链接前请核对浏览器地址栏中的域名。\n请勿向陌生人透露密码、短信验证码或付款信息。",
+  "tips": "如果当前线路打不开，请尝试其他入口，或稍后再试。\n手机用户可在浏览器菜单中选择「添加到主屏幕」，方便下次访问。"
+}</script>
+<script>
+/* 复制与收藏。页面加载时不会请求第三方服务。 */
+(function () {
+  "use strict";
+  var toast = document.getElementById("toast"), timer;
+  function say(text) {
+    toast.textContent=text;
+    toast.className="show";
+    clearTimeout(timer);
+    timer=setTimeout(function(){ toast.className=""; },3000);
+  }
+  function fallback(text, title) {
+    var input=document.createElement("textarea"), ok=false;
+    input.value=text;
+    input.readOnly=true;
+    input.style.cssText="position:fixed;left:0;top:0;width:1px;height:1px;opacity:0";
+    document.body.appendChild(input);
+    input.select();
+    input.setSelectionRange(0,input.value.length);
+    try { ok=document.execCommand("copy"); } catch (_) {}
+    input.remove();
+    if(ok) say(title+"已复制");
+    else window.prompt("请手动复制"+title,text);
+  }
+  async function copy(text,title) {
+    try { await navigator.clipboard.writeText(text); say(title+"已复制"); }
+    catch (_) { fallback(text,title); }
+  }
+  var isMac=/Mac/i.test(navigator.platform), mobile=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)||(isMac&&navigator.maxTouchPoints>1);
+  if(mobile) document.getElementById("key-hint").textContent="收藏本页，随时找到入口";
+  else if(isMac) document.getElementById("shortcut").textContent="⌘ + D";
+  document.addEventListener("click",function(e) {
+    var button=e.target.closest("button[data-action]");
+    if(!button) return;
+    switch(button.dataset.action) {
+      case "save": say(mobile ? "请打开浏览器菜单，选择「添加书签」或「添加到主屏幕」" : "请按 "+(isMac?"⌘ + D":"Ctrl + D")+" 收藏本页"); break;
+      case "page": copy(location.href.split("#")[0],"本页网址"); break;
+      case "copy": copy(button.dataset.value,"网址"); break;
+      case "email": copy(button.dataset.value,"邮箱"); break;
+    }
+  });
+})();
+</script>
+</body>
+</html>
